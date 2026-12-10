@@ -4,7 +4,7 @@
 using namespace std;
 
 int main() {
-    setlocale(LC_ALL, "Russian");
+    setlocale(LC_ALL, "ru-RU");
 
     size_t count_of_students = 30;
     size_t count_of_subjects = 10;
