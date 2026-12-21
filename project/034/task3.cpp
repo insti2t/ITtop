@@ -20,7 +20,6 @@ int main() {
     if(&a == &refa) {
         cout << "true" << endl;
     }
-
     
     if(&b == &refb) {
         cout << "true" << endl;
